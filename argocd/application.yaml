@@ -20,11 +20,3 @@ spec:
     automated:
       prune: true
       selfHeal: true
-```
-
-```bash
-git add argocd/application.yaml
-git commit -m "Add Argo CD Application for webapp" && git push
-kubectl apply -f argocd/application.yaml
-kubectl get application webapp -n argocd -w
-```
