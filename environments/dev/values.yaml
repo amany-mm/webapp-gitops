@@ -1,4 +1,4 @@
 app:
   image:
-    tag: task5
-  readinessPath: /ready      # task3 has no /ready
+    tag: task3
+  readinessPath: /health      # task3 has no /ready
